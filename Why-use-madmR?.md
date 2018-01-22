@@ -1,0 +1,4 @@
+## Why was madmR built?
+
+1. Enable decision analysts the ability to process any size decision matrix quickly and effectively.
+2. Mitigate a gap in the decision analysis community, `madmR` gives decision analysts the ability to run time tested algorithms on their data matrices quickly. This package also has the capability of being leveraged with decision theory research via _design of experiments_, _algorithm output comparisons_, and many more. By utilizing pre-existing algorithms in the package, a full suit of `sensitivity analysis` is utilized to make examining outputs quick and effective. This is done using the famous `ggplot2` package as one of several outputs.
