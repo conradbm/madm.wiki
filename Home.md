@@ -12,4 +12,4 @@ Not sure where to go next? Try one of these links:
 
 **[How to use madmR?](https://www.google.com)**
 
-**[Official Documentation](http://www.google.com)**
+**[Official Documentation](https://github.com/conradbm/madm/wiki/Official-Documentation)**
