@@ -1,8 +1,9 @@
 Welcome to the madmR wiki!
 
 ***
+# madmR
 
-`madmR` is a highly robust tool for decision analysts to enable decision making quickly and effectively.
+A highly robust tool for decision analysts to enable decision making quickly and effectively.
 
 
 Not sure where to go next? Try one of these links:
